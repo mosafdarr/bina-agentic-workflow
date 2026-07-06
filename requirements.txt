@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+# dev
+pytest
+pytest-cov
+httpx
+ruff

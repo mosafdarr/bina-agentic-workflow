@@ -1,0 +1,17 @@
+[project]
+name = "bina"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E,W = pycodestyle (PEP 8), F = pyflakes, I = isort, N = pep8-naming,
+# UP = pyupgrade, B = bugbear. This enforces PEP 8 and clean imports.
+select = ["E", "W", "F", "I", "N", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
